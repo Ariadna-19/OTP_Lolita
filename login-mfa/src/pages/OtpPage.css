@@ -1,0 +1,113 @@
+/* Fondo suave pastel */
+.otp-fondo {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe3ec, #d8eaff, #f7e8ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Tarjeta glass */
+.otp-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(14px);
+  border-radius: 24px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 50px 40px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+/* Título y subtítulo */
+.otp-titulo {
+  color: #6a0dad;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.otp-subtitulo {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+/* Formulario OTP */
+.otp-form input {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-size: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 0 8px rgba(255, 182, 193, 0.3);
+  text-align: center;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.otp-form input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 170, 204, 0.5);
+}
+
+/* Mensaje de error */
+.error {
+  color: #e63946;
+  font-size: 14px;
+  margin: -8px 0 10px;
+}
+
+/* Botón principal */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff9ad5, #b388ff);
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(186, 104, 200, 0.4);
+}
+
+/* Info */
+.otp-info {
+  margin-top: 18px;
+  color: #666;
+  font-size: 15px;
+  font-style: italic;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .otp-card {
+    padding: 40px 25px;
+  }
+
+  .otp-titulo {
+    font-size: 1.7rem;
+  }
+}
